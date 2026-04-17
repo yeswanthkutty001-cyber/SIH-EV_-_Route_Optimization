@@ -1,0 +1,12 @@
+Charging Algorithms:
+-Effective Inputs: Density-map of EV charging stations, Source and Target destinations 
+-Vehicle Routing Algorithms [Charging Stations along the path, Slots should be free, 50% Charging Algorithm]
+-Simple Demo and Explanation 
+
+Optimal Charging Locations: 
+-Consider Synthetic EV Vehicle Distribution Data across a region(e.g. Chennai map), Try to develop an algorithm to find the points on the map, for best spots for EV charging location [Consider EV vehicle Density, Infrastructure, Residential/Office Buildings, Renewable Sources, Type of EV Station]
+
+Dynamic Pricing Models:
+-Demo, with a larger dataset [more effective parameters]
+-Other Algorithms [pros, cons, demo, effectiveness]
+-Net Metering 

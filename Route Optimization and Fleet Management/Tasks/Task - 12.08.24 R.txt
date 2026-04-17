@@ -1,0 +1,7 @@
+Task - 12.08.24
+
+Route Optimization and Fleet Management
+
+Roshan Vijay - Time-series Forecasting(Traffic, Weather)
+Yadunandhan - Driver Behaviour Analysis, Vehicle Maintenance
+Yeswanth - Routing Algorithm(No. of Vehicles, OR Tools, OSRM, Map Coordinates)

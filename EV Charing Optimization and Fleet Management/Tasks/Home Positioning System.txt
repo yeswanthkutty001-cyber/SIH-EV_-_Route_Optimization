@@ -1,0 +1,7 @@
+Home Positioning System
+
+1. Custom Bluetooth Beacons Using Microcontrollers:
+	Microcontroller: Arduino, ESP32 with External Hardware(10-20$)
+
+2. Using Development Boards with Built-in Bluetooth:
+	Boards: nRF52840 DK (40-50$), TI CC2650 LaunchPad (30-40$)

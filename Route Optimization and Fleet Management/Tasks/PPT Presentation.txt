@@ -1,0 +1,13 @@
+Intro - T S Yeswanth
+
+Best-path Optimization(Intro , Technical) - Roshan Vijay(Routing Algorithm, OR Tools), and Vahitha(Time Series forecasting of heuristic values like weather, 
+traffic, road saftey, etc)
+
+Driver Maintenance(Intro, Technical) - Yadunandhan and Yeswanth
+
+HMI- Roshan Vijay
+
+Feasibility - Roshan, Viability - Yadunandhan 
+
+Benefits - Yeswanth, Impact - Vahitha
+

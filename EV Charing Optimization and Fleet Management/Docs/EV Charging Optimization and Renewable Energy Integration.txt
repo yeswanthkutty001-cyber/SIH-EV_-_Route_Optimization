@@ -1,0 +1,10 @@
+EV Charging Optimization and Renewable Energy Integration
+
+1.Utility-side Interface:
+	- Load & Demand Management(via Renewable Energy, Microgrids)
+	- Dynamic Pricing Models
+	- Optimal Locations for EV Stations 	
+
+2.Consumer-side Interface:
+	- Best Plan for Charging(based of RTP, Vehicle-Route Plan)
+	- Incentivising Customers(Peak-Load, V2G)

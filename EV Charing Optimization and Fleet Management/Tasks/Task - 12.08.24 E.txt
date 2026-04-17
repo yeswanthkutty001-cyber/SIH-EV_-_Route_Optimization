@@ -1,0 +1,9 @@
+EV Charging Optimization and Renewable Energy Integration
+
+Date: 12-08-2024
+
+Prasanna N - Charging Algorithms
+Blessy Jeba -  Implemenatation in India, Optimal Charging Locations in India
+Blessie - Dynamic Pricing Model, Demo Code
+Sanjay - Vehicle-Route Planning, Demo Implentation
+Yeswanth - Load Management & Renewable Energy Integration

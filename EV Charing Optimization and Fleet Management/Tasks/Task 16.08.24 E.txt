@@ -1,0 +1,14 @@
+Optimal Charging Locations:
+
+Explain the Demo, Input Parameters, why has the model chosen these points, explain output
+Developing over this Base Algorithm
+
+Load Management:
+
+Explain the Demo, Input Constraints, Why this method/model over others, explain output
+Developing over the base Algorithm
+
+Dynamic Pricing Models:
+
+Explain the Demo, Input Constraints, Why this method/model over others, explain output
+Developing over the base Algorithm

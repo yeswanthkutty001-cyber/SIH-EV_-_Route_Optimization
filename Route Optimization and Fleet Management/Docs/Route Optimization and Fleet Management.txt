@@ -1,0 +1,31 @@
+Route Optimization and Fleet Management:
+
+1. Find the best path:
+	- (Traffic,  Weather) - Historical and Realtime Data [
+		1.Historical Pattern Analysis - ARIMA/Seasonal Decomposition
+		2. Predictive Modeling - Time-based Features, Weather Features, Traffic Incidents
+		3. Real- Traffic Prediction]
+	- A* Algorithm, periodically
+	- (Dynamic Route Optimization) - Closed Feedback Loop [RL/Genetic Algorithms/Ant Colony Optimization/Simulated Annealing], Prior Alerts to 					 Clear Traffic
+
+2. Driver Safety and Vehicle Maintenance:
+	- (Driver Behaviour) - Performance Analysis [
+		1. Behavioral Clustering - K-means/DBSCAN
+		2. Anomaly Detection - Isolation Forest/Autoencoders
+		3. Performance Scoring]
+	- (Vehicle Maintenance) - Periodic and Anomaly Detection [mileage, engine hours, and overall vehicle performance]
+
+3. Interactive Monitoring Fleet Management System:
+	- (Interactive Platform) - Customer Demand, Inventory [
+		1. Reorder Point
+		2. Safety Stock
+		3. Economic Order Quantity
+		4. Just-in-Time]
+	- Interactive Dash Board 
+
+
+Notes:
+
+- Improve the Path Finding algorithm
+- Download the Maps
+- HMI
